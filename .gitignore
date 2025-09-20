@@ -1,0 +1,11 @@
+# ÏÇÏååÇí ÎÇã
+data/*.csv
+
+# æÔååÇí ãæŞÊ äæÊÈæ˜
+notebooks/.ipynb_checkpoints/
+
+# ÇíÊæä
+__pycache__/
+*.pyc
+venv/
+.env
